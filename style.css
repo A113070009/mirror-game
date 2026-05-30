@@ -1,0 +1,195 @@
+body{
+  margin:0;
+  overflow:hidden;
+  font-family:"Microsoft JhengHei";
+}
+
+
+/* 開始畫面 */
+#start-screen{
+  position:fixed;
+
+  width:100%;
+  height:100%;
+
+  background:black;
+
+  display:flex;
+
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  z-index:100;
+}
+
+
+#start-screen h1{
+  color:white;
+  font-size:70px;
+
+  margin-bottom:30px;
+}
+
+
+#start-btn{
+  padding:20px 50px;
+
+  font-size:28px;
+
+  border:none;
+  border-radius:15px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+
+#start-btn:hover{
+  transform:scale(1.1);
+}
+
+
+
+/* 背景 */
+#background{
+  position:fixed;
+
+  width:100%;
+  height:100%;
+
+  background-size:cover;
+  background-position:center;
+
+  transition:1s;
+}
+
+
+
+/* 黑暗效果 */
+#dark-overlay{
+  position:fixed;
+
+  width:100%;
+  height:100%;
+
+  background:black;
+
+  opacity:0.2;
+
+  transition:1s;
+}
+
+
+
+/* 人物 */
+#character{
+  position:fixed;
+
+  left:-350px;
+  bottom:0;
+
+  height:80%;
+
+  z-index:10;
+
+  pointer-events:none;
+
+  animation:float 3s infinite ease-in-out;
+}
+
+
+@keyframes float{
+
+  0%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-10px);
+  }
+
+  100%{
+    transform:translateY(0);
+  }
+
+}
+
+
+
+/* 遊戲框 */
+.game-box{
+  position:absolute;
+
+  bottom:40px;
+  left:50%;
+
+  transform:translateX(-50%);
+
+  width:60%;
+
+  background:rgba(255,255,255,0.9);
+
+  border-radius:20px;
+
+  padding:35px;
+
+  z-index:20;
+
+  box-shadow:0 0 30px rgba(0,0,0,0.5);
+}
+
+
+
+/* 劇情文字 */
+#scene-text{
+  font-size:20px;
+
+  line-height:1.8;
+
+  min-height:45px;
+
+  color:#333;
+}
+
+
+
+/* 按鈕 */
+.choice-btn{
+
+  margin:10px;
+
+  padding:15px 25px;
+
+  border:none;
+  border-radius:12px;
+
+  background:#2f3e5c;
+
+  color:white;
+
+  font-size:18px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+
+.choice-btn:hover{
+  transform:scale(1.05);
+
+  background:#44557a;
+}
+
+
+
+/* 焦慮值 */
+#anxiety-box{
+  margin-top:20px;
+
+  font-size:20px;
+
+  color:#333;
+}
